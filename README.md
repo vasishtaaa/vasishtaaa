@@ -1,60 +1,107 @@
 <div align="center">
-  <h1>Topucherla Vasishta</h1>
-  <p><strong>Full-Stack Systems Engineer &amp; Applied AI Builder</strong></p>
-  <p>
-    Building security-first web platforms, real-time telemetry interfaces,
-    and production computer vision &amp; automation pipelines.
-  </p>
-  <p>
-    <a href="https://digital-estate-nu.vercel.app">
-      <img src="https://img.shields.io/badge/Flagship-DigitalEstate-10B981?style=flat-square" alt="DigitalEstate Live" />
-    </a>
-    <a href="https://vasishtaaa.github.io/ORION/">
-      <img src="https://img.shields.io/badge/Demo-O.R.I.O.N.-3178C6?style=flat-square" alt="ORION Live Demo" />
-    </a>
-    <a href="https://github.com/vasishtaaa?tab=repositories">
-      <img src="https://img.shields.io/badge/GitHub-vasishtaaa-181717?style=flat-square&logo=github" alt="GitHub" />
-    </a>
-  </p>
+  <img src="assets/header.svg" alt="Topucherla Vasishta — Full-Stack Systems Engineer and Applied AI Builder" width="100%" />
+  <br /><br />
+  <a href="https://digital-estate-nu.vercel.app">
+    <img src="https://img.shields.io/badge/Live_App-DigitalEstate-10B981?style=flat-square&logo=vercel&logoColor=white" alt="DigitalEstate Live App" />
+  </a>
+  <a href="https://vasishtaaa.github.io/ORION/">
+    <img src="https://img.shields.io/badge/Live_Demo-O.R.I.O.N.-3B82F6?style=flat-square&logo=githubpages&logoColor=white" alt="O.R.I.O.N. Live Demo" />
+  </a>
+  <a href="https://github.com/vasishtaaa?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-6_Public-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <a href="mailto:vasishata1200@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-Email-EDCB8A?style=flat-square&logo=gmail&logoColor=17130B" alt="Contact via Email" />
+  </a>
 </div>
 
----
+<br />
 
-### What I Build
-
-- **Security-first full-stack systems** — End-to-end encrypted data workflows, row-level security, transactional state machines, MFA, and audit trails.
-- **Real-time telemetry & product interfaces** — High-frequency WebSocket feeds, custom Canvas visualizations, and choreographed React / Next.js UIs.
-- **Applied AI & automation pipelines** — Real-time computer vision (MediaPipe, YOLOv8, OpenCV) and structured LLM workflow orchestration (Gemini API).
+I design and ship **security-first full-stack web applications**, **real-time telemetry interfaces**, and **applied AI pipelines** end to end — from database schema design, cryptographic security boundaries, and automated testing to production deployment and motion choreography.
 
 ---
 
-### Featured Projects
+### Flagship Builds
 
-| Project | Description | Stack | Live / Source |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vasishtaaa/Digital-Estate">DigitalEstate</a></h3>
+      <p><strong>Encrypted Digital Legacy Vault &amp; Conditional Release</strong></p>
+      <p>
+        Prevents accidental or premature release of sensitive family records using a Dead Man's Switch,
+        transactional verifier quorum review, owner-cancellable waiting periods, and time-limited grants.
+      </p>
+      <ul>
+        <li><code>AES-256-GCM</code> + <code>HKDF-SHA256</code> encryption, TOTP MFA &amp; immutable audit logs</li>
+        <li>Dual adapter: Supabase PostgreSQL (9 ordered RLS migrations) &amp; zero-config SQLite</li>
+        <li>182 automated WCAG contrast checks, 153 Vitest tests, Playwright + axe-core CI</li>
+      </ul>
+      <p>
+        <a href="https://digital-estate-nu.vercel.app"><strong>Live App</strong></a> ·
+        <a href="https://github.com/vasishtaaa/Digital-Estate">Source &amp; Docs</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vasishtaaa/ORION">O.R.I.O.N.</a></h3>
+      <p><strong>Real-Time NSE/BSE Telemetry &amp; Quantitative AI Desk</strong></p>
+      <p>
+        Institutional-style desktop market intelligence workspace pairing a multi-threaded Python telemetry
+        server and WebSocket broadcaster with an interactive Next.js 16 analytics client.
+      </p>
+      <ul>
+        <li>42+ active NSE/BSE ticker buffers with simulated L2 order-book depth</li>
+        <li>Canvas candlestick charts, EMA/Bollinger/RSI indicators &amp; algorithmic pattern scanners</li>
+        <li>Voice-operated AI desk assistant (<code>Alt + O</code>), paper trading &amp; options chain hub</li>
+      </ul>
+      <p>
+        <a href="https://vasishtaaa.github.io/ORION/"><strong>Live Demo</strong></a> ·
+        <a href="https://github.com/vasishtaaa/ORION">Source &amp; Docs</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### All Projects
+
+| Project | Domain | What It Solves | Stack |
 | :--- | :--- | :--- | :--- |
-| [**DigitalEstate**](https://github.com/vasishtaaa/Digital-Estate) | Encrypted digital legacy vault & conditional emergency asset release with Dead Man's Switch, quorum verification, and `AES-256-GCM` security. | Next.js 16 · React 19 · TypeScript · Supabase · SQLite | [Live App](https://digital-estate-nu.vercel.app) |
-| [**O.R.I.O.N.**](https://github.com/vasishtaaa/ORION) | Real-time NSE/BSE telemetry engine, order-book depth desk, options hub, and voice-operated quantitative AI assistant. | Next.js 16 · TypeScript · Python · WebSockets | [Live Demo](https://vasishtaaa.github.io/ORION/) |
-| [**BenchPost**](https://github.com/vasishtaaa/BenchPost) | Role-based university community platform for discussions, events (atomic RSVP locking), polls, announcements, and moderation. | React 19 · TypeScript · FastAPI · SQLAlchemy | [Repository](https://github.com/vasishtaaa/BenchPost) |
-| [**Distraction Detection System**](https://github.com/vasishtaaa/Distraction-Detection-System) | Real-time attention, fatigue (`EAR` / `PERCLOS`), 3D head pose, and phone distraction monitoring with a FastAPI dashboard. | Python · OpenCV · MediaPipe · YOLOv8 · FastAPI | [Repository](https://github.com/vasishtaaa/Distraction-Detection-System) |
-| [**Career Guide**](https://github.com/vasishtaaa/Career_Guidance_Platform) | Privacy-first career roadmaps, vector compatibility quiz, global university matching, and 10+ currency localization. | TypeScript · HTML5 · CSS Grid | [Repository](https://github.com/vasishtaaa/Career_Guidance_Platform) |
-| [**AEAS**](https://github.com/vasishtaaa/AEAS) | Automated B2B email outreach pipeline combining Google Sheets, Gemini 2.5 Flash structured JSON, Make.com, and Gmail Drafts. | Make.com · Gemini API · Google Sheets · Gmail · Python | [Repository](https://github.com/vasishtaaa/AEAS) |
+| [**DigitalEstate**](https://github.com/vasishtaaa/Digital-Estate) | Security / SaaS | Encrypted family vault with quorum-verified conditional emergency access. | Next.js 16 · React 19 · TypeScript · Supabase · SQLite |
+| [**O.R.I.O.N.**](https://github.com/vasishtaaa/ORION) | FinTech / Telemetry | Real-time NSE/BSE order-book depth, charting, scanners, and voice AI desk. | Next.js 16 · TypeScript · Python · WebSockets |
+| [**BenchPost**](https://github.com/vasishtaaa/BenchPost) | Full-Stack Web | Role-based university hub with discussions, polls, atomic event RSVPs &amp; moderation. | React 19 · TypeScript · FastAPI · SQLAlchemy |
+| [**Distraction Detection System**](https://github.com/vasishtaaa/Distraction-Detection-System) | Computer Vision | Real-time attention, fatigue (`EAR` / `PERCLOS`), 3D head pose &amp; phone alerts. | Python · OpenCV · MediaPipe · YOLOv8 · FastAPI |
+| [**Career Guide**](https://github.com/vasishtaaa/Career_Guidance_Platform) | EdTech / Frontend | Vector-matched career roadmaps, global university search &amp; 10+ currency localization. | TypeScript · HTML5 · CSS Grid |
+| [**AEAS**](https://github.com/vasishtaaa/AEAS) | AI Automation | Automated B2B outreach drafts with structured JSON and human-in-the-loop review. | Make.com · Gemini 2.5 Flash · Google Sheets · Gmail |
 
 ---
 
-### Core Stack
+### Engineering Focus
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+| Pillar | Practice |
+| :--- | :--- |
+| **Security &amp; Reliability** | Row-level security, encrypted storage, rate limiting, transactional state guards, reproducible CI checks. |
+| **Product &amp; Interface Craft** | Accessible light/dark design systems, high-density telemetry layouts, smooth compositor-backed motion. |
+| **Applied AI &amp; Systems** | Real-time vision pipelines (`solvePnP`, MediaPipe, YOLOv8) and structured LLM workflow orchestration. |
+
+---
+
+### Technical Stack
+
+<p align="center">
+  <img src="assets/stack-bar.svg" alt="Language distribution across public repositories" width="100%" />
 </p>
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | TypeScript, Next.js 16, React 19, Tailwind CSS v4, HTML5, CSS Grid, Framer Motion, React Flow |
+| **Backend &amp; Security** | Python, FastAPI, Node.js, REST APIs, WebSockets, Zod, `AES-256-GCM`, `HKDF-SHA256`, JWT / RBAC |
+| **Data &amp; Infrastructure** | Supabase, PostgreSQL, SQLite, SQLAlchemy, Docker, Vercel, GitHub Actions |
+| **AI &amp; Computer Vision** | OpenCV, MediaPipe, YOLOv8 (Ultralytics), Gemini API, Make.com |
+
+---
+
+<div align="center">
+  <sub>Open to software engineering, full-stack, and applied AI opportunities · <a href="mailto:vasishata1200@gmail.com">vasishata1200@gmail.com</a></sub>
+</div>
