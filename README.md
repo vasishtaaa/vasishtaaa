@@ -16,6 +16,8 @@ I'm a B.Tech CSE student (2028) building secure full-stack applications, respons
 ### 01 / [DigitalEstate](https://github.com/vasishtaaa/Digital-Estate)
 **Secure digital legacy vault**
 
+[![Screenshot of the DigitalEstate public interactive demo; fictional document release workflow](assets/digitalestate-demo.webp)](https://digital-estate-nu.vercel.app/)
+
 A family vault that decides which document may be shared, with whom and after which checks. Requests go through verifier quorum, an owner-cancellable waiting period and a final server-side permission check. Missed check-ins alone never release files.
 
 `Next.js` `TypeScript` `React` `Supabase` `PostgreSQL`
