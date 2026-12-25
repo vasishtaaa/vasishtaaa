@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Topucherla Vasishta | Full-stack development and applied AI</title>
+<desc id="desc">A dark developer portfolio banner with animated data flowing between interface, API, and storage nodes. The animation stops after three passes and respects reduced motion.</desc>
+<defs>
+  <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101925"/><stop offset="1" stop-color="#0b111b"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#58dfaa"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.7" fill="#6b8297" opacity=".17"/></pattern>
+  <style>
+    .trace { stroke-dasharray: 15 210; animation: trace 4s linear 3; }
+    .cursor { animation: cursor 2s ease-in-out 5; }
+    .signal { stroke-dasharray: 220; stroke-dashoffset: 0; animation: signal 4s ease-in-out 3; }
+    .node { animation: node 4s ease-in-out 3; transform-box:fill-box; transform-origin:center; }
+    .n2 { animation-delay:.6s; }.n3 { animation-delay:1.2s; }
+    @keyframes trace { from { stroke-dashoffset:225; } to { stroke-dashoffset:0; } }
+    @keyframes cursor { 0%,100% { opacity:1; } 50% { opacity:.35; } }
+    @keyframes signal { 0% {stroke-dashoffset:220;} 65%,100% {stroke-dashoffset:0;} }
+    @keyframes node { 0%,100% {opacity:1;} 45% {opacity:.55;} }
+    @media (prefers-reduced-motion:reduce) { .trace,.cursor,.signal,.node { animation:none!important; } }
+  </style>
+</defs>
+<rect width="1200" height="330" rx="18" fill="url(#surface)"/>
+<rect x="1" y="1" width="1198" height="328" rx="17" stroke="#303c4b" fill="none"/>
+<rect x="706" y="16" width="474" height="298" rx="15" fill="url(#dots)"/>
+<path d="M0 110H1200M0 218H1200" stroke="#314155" opacity=".13"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+  <text x="52" y="54" font-size="14" fill="#58dfaa" font-weight="600" letter-spacing="2.4">DEV PORTFOLIO / 2028</text>
+  <text x="48" y="121" font-size="58" fill="#f4f8ff" font-weight="750" letter-spacing="-1.7">Topucherla</text>
+  <text x="48" y="184" font-size="58" fill="#f4f8ff" font-weight="750" letter-spacing="-1.7">Vasishta<tspan fill="#58a6ff">.</tspan></text>
+  <text x="52" y="229" fill="#c5d3e3" font-size="23" font-weight="500">Full-stack development &amp; applied AI</text>
+  <text x="52" y="262" fill="#92a4b6" font-size="19">B.Tech CSE student · Hyderabad, India</text>
+  <g transform="translate(52,284)">
+    <rect width="6" height="6" x="0" y="7" rx="3" fill="#58dfaa"/>
+    <text x="16" y="15" fill="#aabac9" font-size="15" font-weight="600">OPEN TO INTERNSHIP OPPORTUNITIES</text>
+  </g>
+  <g transform="translate(795,45)">
+    <rect width="350" height="240" rx="13" fill="#0e1622" stroke="#354354"/>
+    <rect width="350" height="37" rx="13" fill="#172332"/>
+    <path d="M0 37H350" stroke="#354354"/>
+    <circle cx="19" cy="18.5" r="4" fill="#ff8182"/><circle cx="33" cy="18.5" r="4" fill="#e7bd73"/><circle cx="47" cy="18.5" r="4" fill="#58dfaa"/>
+    <text x="176" y="24" text-anchor="middle" fill="#a8b9ce" font-size="13" font-family="ui-monospace,Consolas,monospace">portfolio.tsx</text>
+    <g font-family="ui-monospace,Consolas,monospace" font-size="14">
+      <text x="18" y="66" fill="#7991ac">01</text><text x="49" y="66" fill="#c9a7ff">const</text><text x="96" y="66" fill="#e1e8f0">stack = [</text>
+      <text x="18" y="87" fill="#7991ac">02</text><text x="64" y="87" fill="#81dfb1">"TypeScript", "Next.js",</text>
+      <text x="18" y="108" fill="#7991ac">03</text><text x="64" y="108" fill="#81dfb1">"React", "Python"</text>
+      <text x="18" y="129" fill="#7991ac">04</text><text x="49" y="129" fill="#e1e8f0">];</text>
+      <text x="18" y="156" fill="#7991ac">05</text><text x="49" y="156" fill="#58a6ff">// Build. Test. Ship.</text>
+    </g>
+    <path d="M28 181H322" stroke="#283a4b"/>
+    <path d="M64 208H171H287" stroke="#415469" stroke-width="2" stroke-linecap="round"/>
+    <path class="trace" d="M64 208H171H287" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+    <circle class="node" cx="64" cy="208" r="10" fill="#12243a" stroke="#58a6ff" stroke-width="2"/>
+    <circle class="node n2" cx="171" cy="208" r="10" fill="#12243a" stroke="#58c5fa" stroke-width="2"/>
+    <circle class="node n3" cx="287" cy="208" r="10" fill="#152b2a" stroke="#58dfaa" stroke-width="2"/>
+    <g fill="#b6c7d8" font-size="11" text-anchor="middle">
+      <text x="64" y="232">UI</text><text x="171" y="232">API</text><text x="287" y="232">DATA</text>
+    </g>
+    <rect class="cursor" x="234" y="146" width="8" height="14" rx="1" fill="#58dfaa" opacity=".8"/>
+  </g>
+</g>
+<path class="signal" d="M52 18H630" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" fill="none" opacity=".55"/>
+</svg>

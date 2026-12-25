@@ -1,51 +1,59 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Topucherla Vasishta — B.Tech CSE student, full-stack development and applied AI" width="100%" />
-  <p><a href="https://digital-estate-nu.vercel.app/">DigitalEstate demo</a> · <a href="https://orion-three-beta.vercel.app/">ORION demo</a> · <a href="https://www.linkedin.com/in/vasishta-thopucherla-234824334/">LinkedIn</a> · <a href="mailto:vasishata1200@gmail.com">Email</a></p>
+  <img src="assets/header-animated.svg" alt="Topucherla Vasishta — Full-stack development and applied AI; animated developer portfolio" width="100%"/>
+  <p><a href="https://digital-estate-nu.vercel.app/">DigitalEstate</a> · <a href="https://orion-three-beta.vercel.app/">ORION</a> · <a href="https://www.linkedin.com/in/vasishta-thopucherla-234824334/">LinkedIn</a> · <a href="mailto:vasishata1200@gmail.com">Contact</a></p>
 </div>
 
-I'm a B.Tech Computer Science and Engineering student (2028) in Hyderabad. I build full-stack applications and applied AI prototypes, with a focus on secure workflows, responsive interfaces and testing. I'm open to software engineering and applied AI internships.
+I'm a B.Tech CSE student (2028) building secure full-stack applications, responsive interfaces and applied AI prototypes. My focus is **TypeScript, Next.js and React**, with Python for computer vision and API development.
 
-## Flagship projects
+**6 project repositories · 2 public demos · [ORION cross-browser verification](https://github.com/vasishtaaa/ORION/actions/runs/51530693155) · [DigitalEstate CI history](https://github.com/vasishtaaa/Digital-Estate/actions)**
 
-### [DigitalEstate](https://github.com/vasishtaaa/Digital-Estate) — secure digital legacy vault
+[Pull Shark achievement](https://github.com/vasishtaaa?achievement=pull-shark&tab=achievements) · GitHub Pro · GitHub Student Developer Pack
 
-A family document vault that controls **which document can be shared, with whom, and after which checks**. Missed check-ins do not automatically release files. Requests pass through verifier quorum, a cancellable waiting period and a final server-side permission check.
+---
 
-- Next.js, React, TypeScript, Supabase/PostgreSQL, encrypted local evaluation mode.
-- Role-specific owner, beneficiary and verifier workflows; scoped grants, server-side encryption and audit trail.
-- [Live demo](https://digital-estate-nu.vercel.app/) · [Architecture & source](https://github.com/vasishtaaa/Digital-Estate) · [Automated verification runs](https://github.com/vasishtaaa/Digital-Estate/actions)
+## Featured work
 
-### [ORION](https://github.com/vasishtaaa/ORION) — market analytics and paper-trading simulator
+### 01 / [DigitalEstate](https://github.com/vasishtaaa/Digital-Estate)
+**Secure digital legacy vault**
 
-A responsive trading workspace with interactive candlestick charts, technical indicators, watchlists and simulated trading. The public Vercel demo uses simulated market data; optional Python integrations are local.
+A family vault that decides which document may be shared, with whom and after which checks. Requests go through verifier quorum, an owner-cancellable waiting period and a final server-side permission check. Missed check-ins alone never release files.
 
-- Next.js, React, TypeScript; optional Python telemetry engine.
-- Floating navigation with adaptive glass effects, accessible market menus, loading and reduced-motion states.
-- [Live demo](https://orion-three-beta.vercel.app/) · [Source](https://github.com/vasishtaaa/ORION) · [Cross-browser and performance verification](https://github.com/vasishtaaa/ORION/actions/runs/51530693155)
+`Next.js` `TypeScript` `React` `Supabase` `PostgreSQL`
+
+[Try the demo](https://digital-estate-nu.vercel.app/) · [Read the architecture](https://github.com/vasishtaaa/Digital-Estate) · [Feedback welcome](https://github.com/vasishtaaa/Digital-Estate/issues)
+
+### 02 / [ORION](https://github.com/vasishtaaa/ORION)
+**Market analytics and paper-trading simulator**
+
+[![Screenshot of ORION's interactive candlestick chart and trading terminal using simulated market data](assets/orion-terminal.webp)](https://orion-three-beta.vercel.app/terminal)
+
+A responsive trading workspace with interactive candlestick charts, indicators, watchlists, and paper trading. I focused on an adaptive glass navigation, accessible menus, loading states and reduced motion. The public demo uses simulated market data; optional Python integrations run locally.
+
+`Next.js` `TypeScript` `React` `Python`
+
+[Try the demo](https://orion-three-beta.vercel.app/) · [Source](https://github.com/vasishtaaa/ORION) · [Feedback welcome](https://github.com/vasishtaaa/ORION/issues)
+
+---
 
 ## More projects
 
-| Project | What it does | Technologies |
-| --- | --- | --- |
-| [Distraction Detection System](https://github.com/vasishtaaa/Distraction-Detection-System) | Video-based attention, fatigue, head-pose and phone-use detection. | Python, OpenCV, MediaPipe, YOLOv8, FastAPI |
-| [BenchPost](https://github.com/vasishtaaa/BenchPost) | Campus communities, discussions, polls, event RSVPs and moderation. | React, TypeScript, FastAPI, SQLAlchemy |
-| [Career Guidance Platform](https://github.com/vasishtaaa/Career_Guidance_Platform) | Career assessments, vector-based matching, university search and offline profiles. | TypeScript, HTML, CSS Grid |
-| [AEAS](https://github.com/vasishtaaa/AEAS) | Gemini-powered email workflow that creates drafts for human review, not automatic sending. | Make.com, Gemini API, Google Sheets, Gmail |
+| Project | What it does |
+| :--- | :--- |
+| [Distraction Detection System](https://github.com/vasishtaaa/Distraction-Detection-System) | Video-based attention, fatigue, head-pose and phone-use detection with Python, OpenCV, MediaPipe and pretrained YOLOv8. |
+| [BenchPost](https://github.com/vasishtaaa/BenchPost) | Campus communities, discussions, polls, event RSVPs and moderation with React and FastAPI. |
+| [Career Guidance Platform](https://github.com/vasishtaaa/Career_Guidance_Platform) | Career assessments, vector-based matching, university search and offline profiles in TypeScript. |
+| [AEAS](https://github.com/vasishtaaa/AEAS) | Gemini-powered email automation that creates drafts for human review rather than sending automatically. |
 
-## Engineering toolkit
+## Technical focus
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS
-- **Backend & data:** Python, FastAPI, REST APIs, Node.js, PostgreSQL, Supabase, SQLite
-- **AI & vision:** OpenCV, MediaPipe, pretrained YOLOv8, Gemini API
-- **Verification & tooling:** Git, GitHub Actions, Playwright, Vitest, Docker, Vercel
+**Primary:** TypeScript · Next.js · React · JavaScript · responsive and accessible UI
 
-## Evidence
+**Backend and data:** Python · FastAPI · REST APIs · Supabase · PostgreSQL · Node.js
 
-- **6 project repositories** covering web development, security, computer vision and automation.
-- **2 public demos** with linked source repositories.
-- ORION's December 24 release passed automated checks on Chromium, Firefox and WebKit plus a performance check. [Run evidence](https://github.com/vasishtaaa/ORION/actions/runs/51530693155)
-- DigitalEstate includes automated unit, browser and build checks. [Workflow history](https://github.com/vasishtaaa/Digital-Estate/actions)
-- GitHub [Pull Shark achievement](https://github.com/vasishtaaa?achievement=pull-shark&tab=achievements) · GitHub Student Developer Pack member.
+**Also used:** OpenCV · MediaPipe · YOLOv8 · Gemini API · Playwright · Vitest · Docker · GitHub Actions · Vercel
 
----
-[GitHub](https://github.com/vasishtaaa) · [LinkedIn](https://www.linkedin.com/in/vasishta-thopucherla-234824334/) · [Contact](mailto:vasishata1200@gmail.com)
+## Connect
+
+Open to full-stack and applied AI internships. If a project interests you, try a demo and leave feedback. Stars are appreciated if you find the work useful.
+
+[LinkedIn](https://www.linkedin.com/in/vasishta-thopucherla-234824334/) · [GitHub](https://github.com/vasishtaaa) · [Email](mailto:vasishata1200@gmail.com)
