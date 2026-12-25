@@ -1,59 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Topucherla Vasishta — Full-Stack Systems Engineer and Applied AI Builder">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0A08"/>
-      <stop offset="60%" stop-color="#110F0C"/>
-      <stop offset="100%" stop-color="#080706"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C89B54"/>
-      <stop offset="50%" stop-color="#F2DFB4"/>
-      <stop offset="100%" stop-color="#B8863B"/>
-    </linearGradient>
-    <radialGradient id="ambient" cx="84%" cy="50%" r="34%">
-      <stop offset="0%" stop-color="#EDCB8A" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#EDCB8A" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
-    </pattern>
-  </defs>
-
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#ambient)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" fill="none" stroke="#EDCB8A" stroke-opacity="0.22" stroke-width="1.5"/>
-
-  <!-- Subtle architectural vault-arch emblem on the right -->
-  <g transform="translate(932, 66) scale(2.9)" fill="none">
-    <path d="M5 62V31A27 27 0 0 1 22.5 5.73L25 15.5A17 17 0 0 0 15 31V62Z" stroke="#EDCB8A" stroke-opacity="0.24" stroke-width="1.2"/>
-    <path d="M59 62V31A27 27 0 0 0 41.5 5.73L39 15.5A17 17 0 0 1 49 31V62Z" stroke="#EDCB8A" stroke-opacity="0.24" stroke-width="1.2"/>
-    <path d="M25 2H39L35.8 13.5H28.2Z" fill="#EDCB8A" fill-opacity="0.18" stroke="#EDCB8A" stroke-opacity="0.34" stroke-width="0.9"/>
-    <path d="M30 39.03a4.5 4.5 0 1 1 4 0V46H30Z" fill="#EDCB8A" fill-opacity="0.16">
-      <animate attributeName="fill-opacity" values="0.14;0.34;0.14" dur="4.2s" repeatCount="indefinite"/>
-    </path>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Topucherla Vasishta, B.Tech CSE student, full-stack development and applied AI">
+  <rect width="1200" height="260" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="1198" height="258" rx="13" fill="none" stroke="#30363d"/>
+  <path d="M36 40v180" stroke="#58a6ff" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <text x="62" y="61" fill="#58a6ff" font-size="15" font-weight="600" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+    <text x="60" y="126" fill="#f0f6fc" font-size="53" font-weight="700">Topucherla Vasishta</text>
+    <text x="63" y="167" fill="#c9d1d9" font-size="23">B.Tech CSE student · Full-stack development · Applied AI</text>
+    <text x="63" y="213" fill="#8b949e" font-size="18">Next.js · TypeScript · Python · PostgreSQL</text>
   </g>
-
-  <!-- Left editorial typography -->
-  <text x="68" y="88" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2" fill="#EDCB8A" opacity="0.9">PORTFOLIO &amp; ENGINEERING PROFILE</text>
-
-  <text x="68" y="158" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#FFFAF2">Topucherla Vasishta</text>
-
-  <rect x="68" y="182" width="108" height="2.5" rx="1.25" fill="url(#gold)">
-    <animate attributeName="width" values="84;124;84" dur="5s" repeatCount="indefinite"/>
-  </rect>
-
-  <text x="68" y="220" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="400" fill="#CFC8BC">Full-Stack Systems Engineer  ·  Applied AI Builder</text>
-
-  <!-- Verified summary chips -->
-  <g transform="translate(68, 250)" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500">
-    <rect x="0" y="0" width="142" height="32" rx="16" fill="#1A1814" stroke="#EDCB8A" stroke-opacity="0.28"/>
-    <text x="71" y="20.5" text-anchor="middle" fill="#EDCB8A">6 Public Projects</text>
-
-    <rect x="156" y="0" width="166" height="32" rx="16" fill="#1A1814" stroke="#EDCB8A" stroke-opacity="0.28"/>
-    <text x="239" y="20.5" text-anchor="middle" fill="#FFFAF2">2 Live Deployments</text>
-
-    <rect x="336" y="0" width="212" height="32" rx="16" fill="#1A1814" stroke="#EDCB8A" stroke-opacity="0.28"/>
-    <text x="442" y="20.5" text-anchor="middle" fill="#CFC8BC">TypeScript · Python · SQL</text>
+  <g transform="translate(1010 76)" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 0 0 54l40 54M80 0l40 54-40 54M69 13 51 94" opacity=".85"/>
+    <path d="M-16 54H-38M136 54h22" stroke="#30363d"/>
   </g>
 </svg>
