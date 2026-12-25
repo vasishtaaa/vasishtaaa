@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title description"><title id="title">Technical toolkit — primary and supporting technologies</title><desc id="description">Primary frontend stack TypeScript, Next.js and React. Supporting backend/data, applied AI, and testing tools, organized by layer. Animated connecting lines and cards have a reduced motion fallback.</desc><defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#31404b" stroke-width=".65" opacity=".55"/></pattern><linearGradient id="mint"><stop stop-color="#62edc0"/><stop offset="1" stop-color="#7fb9ff"/></linearGradient><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#101b25"/><stop offset="1" stop-color="#0b141c"/></linearGradient><style>
+@keyframes reveal { from { opacity:.15; transform:translateY(12px) } to { opacity:1;transform:translateY(0) } }
+@keyframes path { 0%{stroke-dashoffset:270} 70%,100%{stroke-dashoffset:0} }
+@keyframes travel { from{stroke-dashoffset:280} to{stroke-dashoffset:0} }
+@keyframes scan { 0%{transform:translateY(0);opacity:0} 12%{opacity:.65} 72%{opacity:.65} 100%{transform:translateY(156px);opacity:0} }
+@keyframes build { from{transform:scaleX(.08);opacity:.65} to{transform:scaleX(1);opacity:1} }
+@keyframes rotor { from{transform:rotate(0)} to{transform:rotate(360deg)} }
+.enter{animation:reveal .8s cubic-bezier(.2,.7,.2,1) both}
+.delay1{animation-delay:.15s}.delay2{animation-delay:.3s}.delay3{animation-delay:.45s}
+.flow{stroke-dasharray:12 268;animation:travel 5.5s linear 4}
+.draw{stroke-dasharray:270;animation:path 2.2s ease-out both}
+.scanner{animation:scan 4s ease-in-out 4}
+.bar{transform-box:fill-box;transform-origin:left center;animation:build 1.6s cubic-bezier(.2,.7,.2,1) both}
+.rotor{transform-box:fill-box;transform-origin:center;animation:rotor 18s linear 2}
+@media(prefers-reduced-motion:reduce){.enter,.flow,.draw,.scanner,.bar,.rotor{animation:none!important}.scanner{opacity:0}}
+</style></defs><rect width="1200" height="410" rx="26" fill="#0a1118"/><rect x="1" y="1" width="1198" height="408" rx="25" fill="none" stroke="#34434e"/><g font-family="system-ui,Segoe UI,Arial,sans-serif"><g><text x="36" y="43" font-size="17" fill="#62edc0" font-weight="500" font-family="ui-monospace,Consolas,monospace" >03 / TECHNICAL WORKBENCH</text><text x="36" y="76" font-size="32" fill="#edf5f6" font-weight="600" >Tools I build with</text></g>
+<g><rect x="36" y="100" width="1128" height="104" rx="16" fill="#112a31" stroke="#426865"/>
+<text x="56" y="127" font-size="15" fill="#62edc0" font-weight="500" font-family="ui-monospace,Consolas,monospace" >PRIMARY FRONTEND</text>
+<text x="56" y="167" font-size="31" fill="#eef8f4" font-weight="600" >TypeScript</text>
+<text x="313" y="167" font-size="31" fill="#eef8f4" font-weight="600" >Next.js</text>
+<text x="528" y="167" font-size="31" fill="#eef8f4" font-weight="600" >React</text>
+<text x="680" y="167" font-size="31" fill="#eef8f4" font-weight="600" >JavaScript</text>
+<text x="951" y="167" font-size="26" fill="#a9c8c9" font-weight="500" >Tailwind</text>
+<path d="M56 184H1140" stroke="#466861" stroke-width="2"/>
+<path class="flow" d="M56 184H1140" stroke="#62edc0" fill="none" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M600 204V224M214 224H985M214 224V236M600 224V236M985 224V236" stroke="#3b6066" fill="none" stroke-width="1.6"/>
+<path class="flow" d="M600 204V224M214 224H985M214 224V236M600 224V236M985 224V236" stroke="#62edc0" fill="none" stroke-width="2.5"/>
+<g class="enter delay1"><rect x="36" y="236" width="364" height="146" rx="15" fill="#111e28" stroke="#34434e"/><text x="54" y="261" font-size="14" fill="#7fb9ff" font-weight="500" font-family="ui-monospace,Consolas,monospace" >01</text><text x="87" y="262" font-size="20" fill="#eef6f4" font-weight="600" >Backend &amp; data</text><text x="54" y="293" font-size="18" fill="#b7c9d0" font-weight="400" >Python · FastAPI · Node.js</text><text x="54" y="321" font-size="18" fill="#b7c9d0" font-weight="400" >REST APIs · PostgreSQL</text><text x="54" y="349" font-size="18" fill="#b7c9d0" font-weight="400" >Supabase · SQLite</text></g><g class="enter delay2"><rect x="416" y="236" width="364" height="146" rx="15" fill="#111e28" stroke="#34434e"/><text x="434" y="261" font-size="14" fill="#7fb9ff" font-weight="500" font-family="ui-monospace,Consolas,monospace" >02</text><text x="467" y="262" font-size="20" fill="#eef6f4" font-weight="600" >Applied AI &amp; vision</text><text x="434" y="293" font-size="18" fill="#b7c9d0" font-weight="400" >OpenCV · MediaPipe</text><text x="434" y="321" font-size="18" fill="#b7c9d0" font-weight="400" >Pretrained YOLOv8</text><text x="434" y="349" font-size="18" fill="#b7c9d0" font-weight="400" >Gemini API</text></g><g class="enter delay3"><rect x="796" y="236" width="368" height="146" rx="15" fill="#111e28" stroke="#34434e"/><text x="814" y="261" font-size="14" fill="#7fb9ff" font-weight="500" font-family="ui-monospace,Consolas,monospace" >03</text><text x="847" y="262" font-size="20" fill="#eef6f4" font-weight="600" >Quality &amp; deployment</text><text x="814" y="293" font-size="18" fill="#b7c9d0" font-weight="400" >Git · GitHub Actions</text><text x="814" y="321" font-size="18" fill="#b7c9d0" font-weight="400" >Playwright · Vitest</text><text x="814" y="349" font-size="18" fill="#b7c9d0" font-weight="400" >Docker · Vercel</text></g></g></svg>
